@@ -13,13 +13,13 @@ I come up with the ideas, test everything and decide what's good enough. I build
 
 ## 🎮 The Six Heroes
 
-<a href="https://brooklynkray.github.io/the-six-heroes/"><img src="six-heroes.webp" alt="The Six Heroes being played: an avalanche, Mount Fuji, four bosses and a swim through a sunken galleon" width="100%"></a>
+<a href="https://brooklynkray.github.io/the-six-heroes/"><img src="six-heroes.webp" alt="The Six Heroes being played: an avalanche, Mount Fuji, the bosses, a swim through a sunken galleon and all six heroes riding a Naga" width="100%"></a>
 
-**Me and my friends, in a pixel-art adventure.** Six heroes, four worlds, four very angry bosses and one curry going cold. It has an opening movie, comic-book boss entrances and a rum shop. There isn't a single image or sound file in the game: every pixel and every note is made by code.
+**Me and my friends, in a pixel-art adventure.** Six heroes, five worlds, five very angry bosses and one curry going cold. It has an opening movie, comic-book boss entrances, a rum shop, a river serpent you can ride, and an ending. There isn't a single image or sound file in the game: every pixel and every note is made by code.
 
 ### [▶ Play it now, free, in your browser](https://brooklynkray.github.io/the-six-heroes/)
 
-<sub>Phone, tablet or computer. No sign-up. · [See how it's made](https://github.com/brooklynkray/the-six-heroes)</sub>
+<sub>Phone, tablet or computer. No sign-up. · [🎬 Watch the trailer](https://brooklynkray.github.io/the-six-heroes/trailer/) · [See how it's made](https://github.com/brooklynkray/the-six-heroes)</sub>
 
 ## 🔦 In the Dark
 
@@ -63,8 +63,8 @@ A mountain bike race down the real road from the Big Buddha in Phuket, built fro
 ## 📡 Latest updates
 
 <!-- latest -->
-- **The Six Heroes** [v1.17.0: Big Entrances](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.17.0) <sub>23 Dec 2026</sub>
-- **The Six Heroes** [v1.16.0: The Movie](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.16.0) <sub>23 Dec 2026</sub>
+- **The Six Heroes** [v1.18.1: The Trailer](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.18.1) <sub>23 Dec 2026</sub>
+- **The Six Heroes** [v1.18.0: The Hollow Castle](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.18.0) <sub>23 Dec 2026</sub>
 - **Big Buddha Downhill** [V8](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v8) <sub>19 Dec 2026</sub>
 - **Big Buddha Downhill** [V7](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v7) <sub>19 Dec 2026</sub>
 - **In the Dark** [v1.0.0 - first stable release](https://github.com/brooklynkray/in-the-dark/releases/tag/v1.0.0) <sub>16 Dec 2026</sub>
