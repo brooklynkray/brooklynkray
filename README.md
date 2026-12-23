@@ -73,6 +73,7 @@ A mountain bike race down the real road from the Big Buddha in Phuket, built fro
 ## 📡 Latest updates
 
 <!-- latest -->
+- **Gunners' Gambit** [v0.2.0: Play a friend online](https://github.com/brooklynkray/gunners-gambit/releases/tag/v0.2.0) <sub>23 Dec 2026</sub>
 - **Big Buddha Downhill** [V11](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v11) <sub>23 Dec 2026</sub>
 - **The Six Heroes** [v1.18.1: The Trailer](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.18.1) <sub>23 Dec 2026</sub>
 - **In the Dark** [v1.0.0 - first stable release](https://github.com/brooklynkray/in-the-dark/releases/tag/v1.0.0) <sub>16 Dec 2026</sub>
