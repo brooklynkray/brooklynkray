@@ -1,7 +1,7 @@
 <a href="https://brooklynkray.github.io/the-six-heroes/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-night.webp">
-  <img src="banner-dawn.webp" alt="Brooklyn. Learning cybersecurity and AI. Building things to see how they work. Six pixel-art heroes march along underneath." width="100%">
+  <img src="banner-dawn.webp" width="1280" height="432" alt="Brooklyn. Learning cybersecurity and AI. Building things to see how they work. Six pixel-art heroes march along underneath.">
 </picture>
 </a>
 
@@ -33,7 +33,7 @@ I come up with the ideas, test everything and decide what's good enough. I build
 pipx install in-the-dark
 ```
 
-<a href="https://github.com/brooklynkray/in-the-dark"><img src="https://raw.githubusercontent.com/brooklynkray/in-the-dark/main/docs/images/opening-read.png" alt="In the Dark's report, opening with a ranked plan of where to start" width="100%"></a>
+<a href="https://github.com/brooklynkray/in-the-dark"><img src="in-the-dark.png" alt="In the Dark's report, opening with a ranked plan of where to start" width="100%"></a>
 
 <sub>Only ever point it at machines you own or have permission to test.</sub>
 
