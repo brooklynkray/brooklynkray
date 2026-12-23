@@ -5,7 +5,7 @@
 </picture>
 </a>
 
-<p align="center"><sub>Somebody has stolen the sun. Switch GitHub to light mode to get it back.</sub></p>
+<p align="center"><sub>In dark mode, somebody has stolen the sun. Switch GitHub to light mode and it comes back out.</sub></p>
 
 Hey, my name's Brooklyn. Here are a few projects I've been playing around with whilst learning about cybersecurity, AI and all that good stuff. Some of it is useful. Some of it is me having a laugh in my spare time.
 
@@ -23,7 +23,7 @@ I come up with the ideas, test everything and decide what's good enough. I build
 
 ## 🔦 In the Dark
 
-[![Stars](https://img.shields.io/github/stars/brooklynkray/in-the-dark?style=flat-square&color=ffd86a)](https://github.com/brooklynkray/in-the-dark/stargazers)
+[![Stars](https://img.shields.io/github/stars/brooklynkray/in-the-dark?style=flat-square&color=ffd86a)](https://github.com/brooklynkray/in-the-dark)
 [![PyPI](https://img.shields.io/pypi/v/in-the-dark?style=flat-square&color=2ea44f)](https://pypi.org/project/in-the-dark/)
 [![Tests](https://github.com/brooklynkray/in-the-dark/actions/workflows/tests.yml/badge.svg)](https://github.com/brooklynkray/in-the-dark/actions/workflows/tests.yml)
 
@@ -51,7 +51,7 @@ Revision as a fighting game. 300 original questions for the CEH v13 exam, health
 <td width="50%" valign="top">
 <a href="https://brooklynkray.github.io/big-buddha-downhill/"><img src="big-buddha.jpg" alt="Big Buddha Downhill: a mountain bike race in Phuket"></a>
 <h3>Big Buddha Downhill</h3>
-A mountain bike race down the real road from the Big Buddha in Phuket, built from real map data. Fifteen rivals to punch, kick and shout at, plus backflips, elephants and 275 coconuts.
+A mountain bike race down the real road from the Big Buddha in Phuket, built from real map data. Up to 23 rivals to punch, kick and shout at, plus backflips, elephants and 275 coconuts. Runs on anything from a phone to a gaming PC.
 <br><br>
 <b><a href="https://brooklynkray.github.io/big-buddha-downhill/">▶ Play</a></b> · <a href="https://github.com/brooklynkray/big-buddha-downhill">Code</a>
 </td>
@@ -63,12 +63,10 @@ A mountain bike race down the real road from the Big Buddha in Phuket, built fro
 ## 📡 Latest updates
 
 <!-- latest -->
+- **Big Buddha Downhill** [V11](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v11) <sub>23 Dec 2026</sub>
 - **The Six Heroes** [v1.18.1: The Trailer](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.18.1) <sub>23 Dec 2026</sub>
-- **The Six Heroes** [v1.18.0: The Hollow Castle](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.18.0) <sub>23 Dec 2026</sub>
-- **Big Buddha Downhill** [V10](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v10) <sub>23 Dec 2026</sub>
-- **Big Buddha Downhill** [V9](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v9) <sub>23 Dec 2026</sub>
-- **Big Buddha Downhill** [V8](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v8) <sub>19 Dec 2026</sub>
 - **In the Dark** [v1.0.0 - first stable release](https://github.com/brooklynkray/in-the-dark/releases/tag/v1.0.0) <sub>16 Dec 2026</sub>
+- **Grit** [Grit v0.1.0](https://github.com/brooklynkray/grit/releases/tag/v0.1.0) <sub>29 Sep 2026</sub>
 <!-- /latest -->
 
 <sub>This list keeps itself up to date.</sub>

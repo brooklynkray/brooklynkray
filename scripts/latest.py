@@ -1,4 +1,4 @@
-"""Fills in the "Latest updates" list in README.md from my own GitHub releases. Standard library only."""
+"""Fills in the "Latest updates" list in README.md with the newest release of each project. Standard library only."""
 import json
 import os
 import re
@@ -18,7 +18,7 @@ def releases(repo):
 
 found = []
 for repo, name in REPOS.items():
-    for x in releases(repo)[:2]:
+    for x in releases(repo)[:1]:
         found.append((x["published_at"], name, x["name"] or x["tag_name"], x["html_url"]))
 found.sort(reverse=True)
 
