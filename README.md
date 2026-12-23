@@ -49,9 +49,9 @@ Revision as a fighting game. 300 original questions for the CEH v13 exam, health
 <b><a href="https://brooklynkray.github.io/omarchy-ceh-practice-game/">▶ Play</a></b> · <a href="https://github.com/brooklynkray/omarchy-ceh-practice-game">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://brooklynkray.github.io/big-buddha-downhill/"><img src="big-buddha.png" alt="Big Buddha Downhill: a mountain bike race in Phuket"></a>
+<a href="https://brooklynkray.github.io/big-buddha-downhill/"><img src="big-buddha.jpg" alt="Big Buddha Downhill: a mountain bike race in Phuket"></a>
 <h3>Big Buddha Downhill</h3>
-A mountain bike race down the real road from the Big Buddha in Phuket, built from real map data. Early days, big upgrade planned.
+A mountain bike race down the real road from the Big Buddha in Phuket, built from real map data. Slides, backflips, elephants and 275 coconuts. Completely rebuilt in V9.
 <br><br>
 <b><a href="https://brooklynkray.github.io/big-buddha-downhill/">▶ Play</a></b> · <a href="https://github.com/brooklynkray/big-buddha-downhill">Code</a>
 </td>
@@ -65,6 +65,7 @@ A mountain bike race down the real road from the Big Buddha in Phuket, built fro
 <!-- latest -->
 - **The Six Heroes** [v1.18.1: The Trailer](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.18.1) <sub>23 Dec 2026</sub>
 - **The Six Heroes** [v1.18.0: The Hollow Castle](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.18.0) <sub>23 Dec 2026</sub>
+- **Big Buddha Downhill** [V9](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v9) <sub>23 Dec 2026</sub>
 - **Big Buddha Downhill** [V8](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v8) <sub>19 Dec 2026</sub>
 - **Big Buddha Downhill** [V7](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v7) <sub>19 Dec 2026</sub>
 - **In the Dark** [v1.0.0 - first stable release](https://github.com/brooklynkray/in-the-dark/releases/tag/v1.0.0) <sub>16 Dec 2026</sub>
