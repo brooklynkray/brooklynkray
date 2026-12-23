@@ -10,7 +10,7 @@ I come up with the ideas, test everything and decide what's good enough. I build
 [![PyPI](https://img.shields.io/pypi/v/in-the-dark?style=flat-square&color=2ea44f)](https://pypi.org/project/in-the-dark/)
 [![Tests](https://github.com/brooklynkray/in-the-dark/actions/workflows/tests.yml/badge.svg)](https://github.com/brooklynkray/in-the-dark/actions/workflows/tests.yml)
 
-**The recon tool that explains itself.** You run a scan and get a wall of open ports. Then what? In the Dark runs Nmap for you, ranks where to start, and tells you what each thing is, why it matters and what to check next. It shows you every command before it runs, and it never claims a vulnerability it hasn't confirmed.
+**The recon tool that explains itself.** You run a scan and get a wall of open ports. Then what? In the Dark runs Nmap for you, ranks where to start, and tells you what each thing is, why it matters and what to check next. There's a field guide, a revision drill and made-up hosts to practise on too. It shows you every command before it runs, and it never claims a vulnerability it hasn't confirmed.
 
 ```bash
 pipx install in-the-dark
@@ -29,7 +29,7 @@ Both are free and run in your browser, on a phone, tablet or computer.
 <td width="50%" valign="top">
 <a href="https://brooklynkray.github.io/the-six-heroes/"><img src="https://raw.githubusercontent.com/brooklynkray/the-six-heroes/main/docs/screenshots/team-strike.png" alt="The Six Heroes: all six heroes striking together"></a>
 <h3>The Six Heroes</h3>
-A pixel-art platformer starring me and my friends. Swap between six heroes, fight three bosses and take on the Hollow King. Every pixel and every note is made by code.
+A pixel-art platformer starring me and my friends. Swap between six heroes, fight four bosses, swim through a sunken galleon and take on the Hollow King. Every pixel and every note is made by code.
 <br><br>
 <b><a href="https://brooklynkray.github.io/the-six-heroes/">▶ Play</a></b> · <a href="https://github.com/brooklynkray/the-six-heroes">Code</a>
 </td>
@@ -47,7 +47,7 @@ A mountain bike race down the real road from the Big Buddha in Phuket to Chalong
 
 | Project | What it does |
 |---|---|
-| [CEH Practice](https://github.com/brooklynkray/omarchy-ceh-practice-game) | 300 original questions for the CEH v13 exam, dressed up as a fighting game, with a grime soundtrack |
+| [CEH Practice](https://github.com/brooklynkray/omarchy-ceh-practice-game) | 300 original questions for the CEH v13 exam, dressed up as a fighting game, with a grime soundtrack. **[▶ Play](https://brooklynkray.github.io/omarchy-ceh-practice-game/)** |
 | [Grab Notebook](https://github.com/brooklynkray/grab-notebook) | My notebook for the Omarchy desktop, set up for studying: quizzes, flashcards and read aloud |
 | [Grit](https://github.com/brooklynkray/grit) | One honest line of motivation in your bar when you need a push. No cheese |
 
