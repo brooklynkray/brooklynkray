@@ -21,6 +21,16 @@ I come up with the ideas, test everything and decide what's good enough. I build
 
 <sub>Phone, tablet or computer. No sign-up. · [🎬 Watch the trailer](https://brooklynkray.github.io/the-six-heroes/trailer/) · [See how it's made](https://github.com/brooklynkray/the-six-heroes)</sub>
 
+## ♟️ Gunners' Gambit
+
+<a href="https://brooklynkray.github.io/gunners-gambit/"><img src="gunners-gambit.jpg" alt="Gunners' Gambit: brass and steel chess pieces on a polished board, with field guns for rooks" width="100%"></a>
+
+**Chess in an old officers' mess.** Brass against steel, with field guns for rooks that actually fire when they take something. Send a friend a link and play them wherever they are, or share one laptop. Bots and a trainer are next.
+
+### [▶ Play it now, free, in your browser](https://brooklynkray.github.io/gunners-gambit/)
+
+<sub>No sign-up. · [See how it's made](https://github.com/brooklynkray/gunners-gambit)</sub>
+
 ## 🔦 In the Dark
 
 [![Stars](https://img.shields.io/github/stars/brooklynkray/in-the-dark?style=flat-square&color=ffd86a)](https://github.com/brooklynkray/in-the-dark)

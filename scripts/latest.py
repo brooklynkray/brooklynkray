@@ -5,7 +5,7 @@ import re
 import urllib.request
 from datetime import datetime
 
-REPOS = {"the-six-heroes": "The Six Heroes", "in-the-dark": "In the Dark", "big-buddha-downhill": "Big Buddha Downhill", "grit": "Grit"}
+REPOS = {"the-six-heroes": "The Six Heroes", "gunners-gambit": "Gunners' Gambit", "in-the-dark": "In the Dark", "big-buddha-downhill": "Big Buddha Downhill", "grit": "Grit"}
 
 
 def releases(repo):
