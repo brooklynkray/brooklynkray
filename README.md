@@ -15,7 +15,7 @@ I come up with the ideas, test everything and decide what's good enough. I build
 
 <a href="https://brooklynkray.github.io/the-six-heroes/"><img src="six-heroes.webp" alt="The Six Heroes being played: an avalanche, Mount Fuji, the bosses, a swim through a sunken galleon and all six heroes riding a Naga" width="100%"></a>
 
-**Me and my friends, in a pixel-art adventure.** Six heroes, five worlds, five very angry bosses and one curry going cold. It has an opening movie, comic-book boss entrances, a rum shop, a river serpent you can ride, and an ending. There isn't a single image or sound file in the game: every pixel and every note is made by code.
+**Me and my friends, in a pixel-art adventure.** Six heroes, five worlds, five very angry bosses and one curry going cold. It has an opening movie, comic-book boss entrances, a rum shop, a river serpent you can ride, and an ending. **New: play all five levels with one or two friends, wherever they are.** Just send them a link. There isn't a single image or sound file in the game: every pixel and every note is made by code.
 
 ### [▶ Play it now, free, in your browser](https://brooklynkray.github.io/the-six-heroes/)
 
