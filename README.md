@@ -41,6 +41,16 @@ I come up with the ideas, test everything and decide what's good enough. I build
 
 <sub>Phone, tablet or computer. Works offline. No sign-up. · [See how it's made](https://github.com/brooklynkray/talay)</sub>
 
+## 🌊 Low Tide
+
+<a href="https://brooklynkray.github.io/low-tide/"><img src="low-tide.webp" alt="Low Tide: a beach seen from above by day, at dusk with a candle floating out on a flower, and at night with the foam glowing as the sea comes in" width="100%"></a>
+
+**Somewhere quiet to go for a few minutes.** It asks how you're doing and offers a couple of things that might help. Breathe with the sea as it comes and goes, write a worry down and send it out on the water, draw in the sand, or put some rain on and go to sleep. Nothing you do there is saved or sent anywhere.
+
+### [▶ Open it, free, in your browser](https://brooklynkray.github.io/low-tide/)
+
+<sub>Phone, tablet or computer. Works offline. No sign-up. · [See how it's made](https://github.com/brooklynkray/low-tide)</sub>
+
 ## 🔦 In the Dark
 
 [![Stars](https://img.shields.io/github/stars/brooklynkray/in-the-dark?style=flat-square&color=ffd86a)](https://github.com/brooklynkray/in-the-dark)
@@ -83,11 +93,11 @@ A mountain bike race down the real road from the Big Buddha in Phuket, built fro
 ## 📡 Latest updates
 
 <!-- latest -->
+- **Low Tide** [v1.0.0: The first tide](https://github.com/brooklynkray/low-tide/releases/tag/v1.0.0) <sub>24 Dec 2026</sub>
 - **Talay** [v1.0.0: The first version](https://github.com/brooklynkray/talay/releases/tag/v1.0.0) <sub>24 Dec 2026</sub>
 - **Gunners' Gambit** [v0.3.0: Play the battery](https://github.com/brooklynkray/gunners-gambit/releases/tag/v0.3.0) <sub>24 Dec 2026</sub>
 - **Big Buddha Downhill** [V11](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v11) <sub>23 Dec 2026</sub>
 - **The Six Heroes** [v1.18.1: The Trailer](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.18.1) <sub>23 Dec 2026</sub>
-- **In the Dark** [v1.0.0 - first stable release](https://github.com/brooklynkray/in-the-dark/releases/tag/v1.0.0) <sub>16 Dec 2026</sub>
 <!-- /latest -->
 
 <sub>This list keeps itself up to date.</sub>
