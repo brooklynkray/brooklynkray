@@ -103,11 +103,11 @@ A mountain bike race down the real road from the Big Buddha in Phuket, built fro
 ## 📡 Latest updates
 
 <!-- latest -->
+- **In the Dark** [v1.1.0 - learn it, drill it, compare it](https://github.com/brooklynkray/in-the-dark/releases/tag/v1.1.0) <sub>24 Dec 2026</sub>
 - **Gunners' Gambit** [v0.4.0: It tells you why](https://github.com/brooklynkray/gunners-gambit/releases/tag/v0.4.0) <sub>24 Dec 2026</sub>
 - **The Six Heroes** [v1.21.0: Carry On From the Checkpoint](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.21.0) <sub>24 Dec 2026</sub>
 - **Low Tide** [v1.0.0: The first tide](https://github.com/brooklynkray/low-tide/releases/tag/v1.0.0) <sub>24 Dec 2026</sub>
 - **Talay** [v1.0.0: The first version](https://github.com/brooklynkray/talay/releases/tag/v1.0.0) <sub>24 Dec 2026</sub>
-- **Big Buddha Downhill** [V11](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v11) <sub>23 Dec 2026</sub>
 <!-- /latest -->
 
 <sub>This list keeps itself up to date.</sub>
