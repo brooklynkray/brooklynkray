@@ -25,11 +25,21 @@ I come up with the ideas, test everything and decide what's good enough. I build
 
 <a href="https://brooklynkray.github.io/gunners-gambit/"><img src="gunners-gambit.jpg" alt="Gunners' Gambit: brass and steel chess pieces on a polished board, with field guns for rooks" width="100%"></a>
 
-**Chess in an old officers' mess.** Brass against steel, with field guns for rooks that actually fire when they take something. Send a friend a link and play them wherever they are, or share one laptop. Bots and a trainer are next.
+**Chess in an old officers' mess.** Brass against steel, with field guns for rooks that actually fire when they take something. Send a friend a link and play them wherever they are, or take on six opponents, from a raw recruit to a colonel who doesn't miss much. There's a coach who warns you before you blunder, plus 70 drills. The chess engine is our own.
 
 ### [▶ Play it now, free, in your browser](https://brooklynkray.github.io/gunners-gambit/)
 
 <sub>No sign-up. · [See how it's made](https://github.com/brooklynkray/gunners-gambit)</sub>
+
+## 🪷 Talay · ทะเล
+
+<a href="https://brooklynkray.github.io/talay/"><img src="talay.webp" alt="Talay: Sudoku boards made of painted Phuket tiles, in front of Phang Nga Bay, a pink lotus lake, misty cliffs and a headland at dusk" width="100%"></a>
+
+**Sudoku from the south of Thailand, in English and Thai.** Every level is a real place, from the cliffs of Phang Nga Bay to the squid boats off Phromthep Cape. Finish a box and its tile paints itself in. The hints tell you why, and there's a new puzzle every day that's the same for everybody.
+
+### [▶ Play it now, free, in your browser · เล่นเลย](https://brooklynkray.github.io/talay/)
+
+<sub>Phone, tablet or computer. Works offline. No sign-up. · [See how it's made](https://github.com/brooklynkray/talay)</sub>
 
 ## 🔦 In the Dark
 
@@ -73,11 +83,11 @@ A mountain bike race down the real road from the Big Buddha in Phuket, built fro
 ## 📡 Latest updates
 
 <!-- latest -->
-- **Gunners' Gambit** [v0.2.0: Play a friend online](https://github.com/brooklynkray/gunners-gambit/releases/tag/v0.2.0) <sub>23 Dec 2026</sub>
+- **Talay** [v1.0.0: The first version](https://github.com/brooklynkray/talay/releases/tag/v1.0.0) <sub>24 Dec 2026</sub>
+- **Gunners' Gambit** [v0.3.0: Play the battery](https://github.com/brooklynkray/gunners-gambit/releases/tag/v0.3.0) <sub>24 Dec 2026</sub>
 - **Big Buddha Downhill** [V11](https://github.com/brooklynkray/big-buddha-downhill/releases/tag/v11) <sub>23 Dec 2026</sub>
 - **The Six Heroes** [v1.18.1: The Trailer](https://github.com/brooklynkray/the-six-heroes/releases/tag/v1.18.1) <sub>23 Dec 2026</sub>
 - **In the Dark** [v1.0.0 - first stable release](https://github.com/brooklynkray/in-the-dark/releases/tag/v1.0.0) <sub>16 Dec 2026</sub>
-- **Grit** [Grit v0.1.0](https://github.com/brooklynkray/grit/releases/tag/v0.1.0) <sub>29 Sep 2026</sub>
 <!-- /latest -->
 
 <sub>This list keeps itself up to date.</sub>
