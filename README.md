@@ -19,7 +19,9 @@ I come up with the ideas, test everything and decide what's good enough. I build
 
 ### [▶ Play it now, free, in your browser](https://brooklynkray.github.io/the-six-heroes/)
 
-<sub>Phone, tablet or computer. No sign-up. · [🎬 Watch the trailer](https://brooklynkray.github.io/the-six-heroes/trailer/) · [See how it's made](https://github.com/brooklynkray/the-six-heroes)</sub>
+<sub>Phone, tablet or computer. No sign-up. · [🎬 Watch the trailer](https://brooklynkray.github.io/the-six-heroes/trailer/)</sub>
+
+**[📖 The game's own page](https://github.com/brooklynkray/the-six-heroes#readme)** · [🎮 Controls](https://github.com/brooklynkray/the-six-heroes#controls) · [🆕 What's new](https://github.com/brooklynkray/the-six-heroes/releases)
 
 ## ♟️ Gunners' Gambit
 
@@ -29,7 +31,9 @@ I come up with the ideas, test everything and decide what's good enough. I build
 
 ### [▶ Play it now, free, in your browser](https://brooklynkray.github.io/gunners-gambit/)
 
-<sub>No sign-up. · [See how it's made](https://github.com/brooklynkray/gunners-gambit)</sub>
+<sub>No sign-up.</sub>
+
+**[📖 The game's own page](https://github.com/brooklynkray/gunners-gambit#readme)** · [🎮 Controls](https://github.com/brooklynkray/gunners-gambit#controls) · [🆕 What's new](https://github.com/brooklynkray/gunners-gambit/releases)
 
 ## 🪷 Talay · ทะเล
 
@@ -39,7 +43,9 @@ I come up with the ideas, test everything and decide what's good enough. I build
 
 ### [▶ Play it now, free, in your browser · เล่นเลย](https://brooklynkray.github.io/talay/)
 
-<sub>Phone, tablet or computer. Works offline. No sign-up. · [See how it's made](https://github.com/brooklynkray/talay)</sub>
+<sub>Phone, tablet or computer. Works offline. No sign-up.</sub>
+
+**[📖 The game's own page](https://github.com/brooklynkray/talay#readme)** · [🎮 Controls](https://github.com/brooklynkray/talay#keys) · [🆕 What's new](https://github.com/brooklynkray/talay/releases)
 
 ## 🌊 Low Tide
 
@@ -49,7 +55,9 @@ I come up with the ideas, test everything and decide what's good enough. I build
 
 ### [▶ Open it, free, in your browser](https://brooklynkray.github.io/low-tide/)
 
-<sub>Phone, tablet or computer. Works offline. No sign-up. · [See how it's made](https://github.com/brooklynkray/low-tide)</sub>
+<sub>Phone, tablet or computer. Works offline. No sign-up.</sub>
+
+**[📖 Low Tide's own page](https://github.com/brooklynkray/low-tide#readme)** · [🆕 What's new](https://github.com/brooklynkray/low-tide/releases)
 
 ## 🔦 In the Dark
 
@@ -67,6 +75,8 @@ pipx install in-the-dark
 
 <sub>Only ever point it at machines you own or have permission to test.</sub>
 
+**[📖 The tool's own page](https://github.com/brooklynkray/in-the-dark#readme)** · [🚀 Quick start](https://github.com/brooklynkray/in-the-dark#quick-start) · [🆕 What's new](https://github.com/brooklynkray/in-the-dark/releases)
+
 ## 🕹️ More to play with
 
 <table>
@@ -76,14 +86,14 @@ pipx install in-the-dark
 <h3>CEH Practice</h3>
 Revision as a fighting game. 300 original questions for the CEH v13 exam, health bars, combos and a grime soundtrack.
 <br><br>
-<b><a href="https://brooklynkray.github.io/omarchy-ceh-practice-game/">▶ Play</a></b> · <a href="https://github.com/brooklynkray/omarchy-ceh-practice-game">Code</a>
+<b><a href="https://brooklynkray.github.io/omarchy-ceh-practice-game/">▶ Play</a></b> · <a href="https://github.com/brooklynkray/omarchy-ceh-practice-game#readme">📖 Its own page</a> · <a href="https://github.com/brooklynkray/omarchy-ceh-practice-game#controls">🎮 Controls</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://brooklynkray.github.io/big-buddha-downhill/"><img src="big-buddha.jpg" alt="Big Buddha Downhill: a mountain bike race in Phuket"></a>
 <h3>Big Buddha Downhill</h3>
 A mountain bike race down the real road from the Big Buddha in Phuket, built from real map data. Up to 23 rivals to punch, kick and shout at, plus backflips, elephants and 275 coconuts. Runs on anything from a phone to a gaming PC.
 <br><br>
-<b><a href="https://brooklynkray.github.io/big-buddha-downhill/">▶ Play</a></b> · <a href="https://github.com/brooklynkray/big-buddha-downhill">Code</a>
+<b><a href="https://brooklynkray.github.io/big-buddha-downhill/">▶ Play</a></b> · <a href="https://github.com/brooklynkray/big-buddha-downhill#readme">📖 Its own page</a> · <a href="https://github.com/brooklynkray/big-buddha-downhill#how-to-play-on-a-laptop-or-computer">🎮 Controls</a> · <a href="https://github.com/brooklynkray/big-buddha-downhill/releases">🆕 What's new</a>
 </td>
 </tr>
 </table>
