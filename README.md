@@ -63,7 +63,7 @@ I come up with the ideas, test everything and decide what's good enough. I build
 pipx install in-the-dark
 ```
 
-<a href="https://github.com/brooklynkray/in-the-dark"><img src="in-the-dark.png" alt="In the Dark's report, opening with a ranked plan of where to start" width="100%"></a>
+<a href="https://github.com/brooklynkray/in-the-dark"><img src="in-the-dark.webp" alt="In the Dark running in a terminal: the logo, the startup checks and the menu, then a ranked plan of where to start on a made-up practice machine" width="100%"></a>
 
 <sub>Only ever point it at machines you own or have permission to test.</sub>
 
